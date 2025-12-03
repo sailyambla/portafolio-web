@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portafolio Saily Ambla</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    background: #000 url("fondo.jpg") repeat;
+    color: white;
+    cursor: none; 
+}
+
+#cursorImage {
+    position: fixed;
+    width: 35px;
+    height: 35px;
+    background-image: url('./Cursor.png');
+    background-size: contain;
+    background-repeat: no-repeat;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    z-index: 9999;
+}
+
+.contenedor {
+    padding: 120px 20px;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.contenido {
+    max-width: 1100px;
+    margin: auto;
+}
+
+.barra-superior {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: rgba(30, 29, 29, 0.9);
+    border-bottom: 3px solid #ff6200;
+    padding: 15px 20px;
+    z-index: 1000;
+}
+
+.navegacion {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navegacion-links {
+    display: flex;
+    gap: 20px;
+}
+
+.enlace-nav {
+    color: white;
+    text-decoration: none;
+}
+
+.enlace-nav:hover {
+    color: #ff6200;
+}
+
+.zorro-img {
+    width: 260px;
+    max-width: 70%;
+    margin: auto;
+}
+
+.cajitas {
+    background: rgba(30, 29, 29, 0.9);
+    padding: 30px;
+    border-radius: 20px;
+}
+
+h1, h2 {
+    margin-bottom: 15px;
+}
+
+p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+}
+
+.herramientas img {
+    width: 70px;
+    margin-right: 10px;
+}
+
+.lista-habilidades {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+}
+
+.lista-habilidades li {
+    background: rgba(245, 106, 6, 0.1);
+    padding: 14px 14px;
+    border-radius: 20px;
+}
+
+.imagen-habilidad {
+    width: 150px;
+    margin-top: 20px;
+}
+
+.menu-disenos {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.enlace-disenos {
+    text-decoration: none;
+    color: white;
+    border: 1px solid #ff6200;
+    padding: 10px 26px;
+    border-radius: 20px;
+}
+
+.enlace-disenos:hover {
+    background: #ff6200;
+}
+
+.galeria {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+}
+
+.tarjeta {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.tarjeta img {
+    width: 100%;
+    display: block;
+    transition: transform 0.3s;
+    border-radius: 12px;
+}
+
+.tarjeta img:hover {
+    transform: scale(1.05);
+}
+
+@media (max-width: 700px) {
+    .navegacion {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .contenedor {
+        padding-top: 150px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<div id="cursorImage"></div>
+
+<header class="barra-superior">
+    <nav class="navegacion">
+        <div class="logo">Saily Ambla</div>
+
+        <div class="navegacion-links">
+            <a href="#inicio" class="enlace-nav">Inicio</a>
+            <a href="#quien-soy" class="enlace-nav">¿Quién soy?</a>
+            <a href="#un-poco-mas" class="enlace-nav">Un poco más</a>
+            <a href="#mis-disenos" class="enlace-nav">Mis diseños</a>
+        </div>
+    </nav>
+</header>
+
+<main>
+
+<div id="inicio" class="contenedor inicio">
+    <img src="yo4.png" class="zorro-img">
+</div>
+
+<div id="quien-soy" class="contenedor sobre-mi">
+    <div class="contenido cajitas">
+        <h1>Holaaa...</h1>
+        <p>
+            Soy Saily Ambla, aunque muchos me conocen como Chaly.
+Si estás aquí, primero que todo, gracias por darte un momento 
+para conocer lo que hago y, sobre todo, quién soy a través de lo que 
+creo. Nací en Venezuela, y hoy estoy construyendo mi camino en Chile, 
+donde estudio Diseño Gráfico en la Universidad UNIACC. Este 
+portafolio es una parte de ese recorrido: una mezcla entre mi proceso académico,  mi crecimiento personal y mi búsqueda constante por encontrar una voz visual propia.
+        </p>
+        <p>
+           Siempre he sentido que el diseño no se trata solo de hacer cosas bonitas, sino de contar algo real, de transmitir una emoción o una historia que conecte con los demás. Cada proyecto aquí tiene algo de eso: un 
+pedazo de mi sensibilidad, de mis aprendizajes, y también de mis contradicciones. Me inspiran las emociones, las personas, los silencios, los colores que dicen sin hablar… Me gusta explorar desde lo íntimo, desde ese lugar donde el arte se cruza con la vida. Así que bienvenido 
+a este espacio. No esperes solo trabajos: espera mi proceso, 
+mis intentos, mis búsquedas.
+        </p>
+        <p>
+           Espero que al recorrerlo puedas ver no solo a una diseñadora en formación, sino también a una persona que está aprendiendo a transformar su historia en creación.
+        </p>
+    </div>
+</div>
+
+<div id="un-poco-mas" class="contenedor un-poco-mas">
+    <div class="contenido cajitas">
+        <h2>Herramientas</h2>
+        <div class="herramientas">
+            <img src="planetaai.png">
+            <img src="planetaps.png">
+            <img src="planetaid.png">
+            <p class="herramientas">
+                Ilustrator<br>
+                Photoshop<br>
+                InDesign<br>
+            </p>
+        </div>
+
+        <h2 style="margin-top:25px;">Contactos</h2>
+        <img src="solo.png">
+        <p class="contacto">
+            sailyvalera61@gmail.com<br>
+            @__valentina2708__<br>
+            +56 9 3681 1664
+        </p>
+
+        <h2 style="margin-top:25px;">Habilidades</h2>
+        <ul class="lista-habilidades">
+            <li>Responsable</li>
+            <li>Detallista</li>
+            <li>Creativa</li>
+            <li>Apasionada</li>
+            <li>Honesta</li>
+            <li>Atenta</li>
+        </ul>
+
+        <img src="yo5.png" class="imagen-habilidad">
+
+    </div>
+</div>
+
+<div id="mis-disenos" class="contenedor disenos">
+    <div class="contenido cajitas">
+
+        <h2>Mis diseños</h2>
+
+        <div class="menu-disenos">
+            <a href="#editorial" class="enlace-disenos">Editorial</a>
+            <a href="#marcas" class="enlace-disenos">Marcas</a>
+            <a href="#fotografia" class="enlace-disenos">Fotografía</a>
+            <a href="#posters" class="enlace-disenos">Posters</a>
+            <a href="#otros" class="enlace-disenos">Otros</a>
+        </div>
+
+    </div>
+</div>
+
+<div id="editorial" class="contenedor seccion-galeria">
+    <div class="contenido cajitas">
+        <h2>Editorial</h2>
+        <p> A lo largo de los semestres he desarrollado diversos trabajos editoriales, comenzando en el primer semestre con la realización de portadas de revistas y diarios, donde exploré distintas técnicas y conceptos de diseño. Más adelante, en el tercer semestre, creé un cómic y un juego interactivo inspirados en mi grupo de música favorito, elaborados en InDesign. Finalmente, en el cuarto semestre, produje poesías, haikus y un libro de cuentos para la clase de Editorial, también utilizando InDesign.</p>
+
+        <div class="galeria">
+            <div class="tarjeta"><img src="1.jpg"></div>
+            <div class="tarjeta"><img src="saily.ambla_ilustracion_publicitaria.png"></div>
+            <div class="tarjeta"><img src="Boceto 1 copia.jpg"></div>
+            <div class="tarjeta"><img src="PRACTICA CHALY.jpg"></div>
+            <div class="tarjeta"><img src="Comic.Saily.jpg"></div>
+            <div class="tarjeta"><img src="PROSSSSA2.jpg"></div>
+            <div class="tarjeta"><img src="poesia.jpg"></div>
+            <div class="tarjeta"><img src="Lenguas del Azul.jpg"></div>
+        </div>
+    </div>
+</div>
+
+<div id="marcas" class="contenedor seccion-galeria">
+    <div class="contenido cajitas">
+        <h2>Marcas</h2>
+        <p>En el segundo semestre creé mi propia marca de comida gourmet para foodies, desarrollando su identidad y concepto. Durante ese mismo semestre también realicé el branding de las marcas de otros compañeros, aplicando estrategias visuales y comunicacionales. Más adelante, en el tercer semestre, diseñé mi monograma, consolidando mi estilo y exploración en el ámbito de las marcas.</p>
+
+        <div class="galeria">
+            <div class="tarjeta"><img src="VALLA PUESTA.jpg"></div>
+            <div class="tarjeta"><img src="paradero posters.jpg"></div>
+            <div class="tarjeta"><img src="POSTER CHICO PARED.jpg"></div>
+            <div class="tarjeta"><img src="Mockup_3 chaly.jpg"></div>
+            <div class="tarjeta"><img src="MANUAL DE MARCA CHALY copia 3.jpg"></div>
+            <div class="tarjeta"><img src="MANUAL DE MARCA CHALY copia 3 - copia.jpg"></div>
+            <div class="tarjeta"><img src="SISTEMA GRAFICO  copia1.jpg"></div>
+            <div class="tarjeta"><img src="yo2.png"></div>
+        </div>
+    </div>
+</div>
+
+<div id="fotografia" class="contenedor seccion-galeria">
+    <div class="contenido cajitas">
+        <h2>Fotografía</h2>
+        <p>En el tercer semestre cursamos Fotografía, y estas son algunas de mis trabajos más destacados, donde exploré composición, luz, color y narrativa visual.</p>
+
+        <div class="galeria">
+            <div class="tarjeta"><img src="3.jpg"></div>
+            <div class="tarjeta"><img src="f1.jpg"></div>
+            <div class="tarjeta"><img src="f3.jpg"></div>
+            <div class="tarjeta"><img src="f4.jpg"></div>
+            <div class="tarjeta"><img src="AFICHE 2.jpg"></div>
+            <div class="tarjeta"><img src="f2.jpg"></div>
+            <div class="tarjeta"><img src="yo7.png"></div>
+        </div>
+    </div>
+</div>
+
+<div id="posters" class="contenedor seccion-galeria">
+    <div class="contenido cajitas">
+        <h2>Posters</h2>
+        <p>La realización de pósters ha sido una constante a lo largo de mi carrera, y en ellos se puede apreciar claramente mi evolución como diseñadora, tanto en el manejo de la composición como en el desarrollo de mi estilo personal.</p>
+
+        <div class="galeria">
+            <div class="tarjeta"><img src="afiche chalyFINAL.jpg"></div>
+            <div class="tarjeta"><img src="AFICHE 2.jpg"></div>
+            <div class="tarjeta"><img src="SAILY AMBLA COMPOSICION 2.png"></div>
+            <div class="tarjeta"><img src="yo6.png"></div>
+        </div>
+    </div>
+</div>
+
+<div id="otros" class="contenedor seccion-galeria">
+    <div class="contenido cajitas">
+        <h2>Otros</h2>
+        <p>Y para finalizar, presento un par de trabajos adicionales que también he realizado a lo largo de la carrera, complementando y ampliando mi desarrollo como diseñadora.</p>
+
+        <div class="galeria">
+            <div class="tarjeta"><img src="comunicacion 2.png"></div>
+            <div class="tarjeta"><img src="Saily Ambla Ejercicio 1.png"></div>
+            <div class="tarjeta"><img src="ENTRADA CHALY.jpg"></div>
+            <div class="tarjeta"><img src="yo3.png"></div>
+        </div>
+    </div>
+</div>
+
+</main>
+
+<script>
+document.addEventListener("mousemove", (e) => {
+    const cursor = document.getElementById("cursorImage");
+    cursor.style.top = e.clientY + "px";
+    cursor.style.left = e.clientX + "px";
+});
+</script>
+
+</body>
+</html>
